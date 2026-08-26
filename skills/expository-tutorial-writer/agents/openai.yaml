@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expository Tutorial Writer"
+  short_description: "Write clear, structured educational tutorials"
+  default_prompt: "Use $expository-tutorial-writer to create a beginner-friendly tutorial about this topic."
