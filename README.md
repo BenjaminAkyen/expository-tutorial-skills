@@ -1,5 +1,7 @@
 # Expository Tutorial Skills
 
+[![skills.sh](https://skills.sh/b/BenjaminAkyen/expository-tutorial-skills)](https://skills.sh/BenjaminAkyen/expository-tutorial-skills)
+
 A portable Agent Skill for creating clear, structured, beginner-friendly educational and technical tutorials.
 
 It is designed for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, and other agents that support the [Agent Skills format](https://agentskills.io/).
