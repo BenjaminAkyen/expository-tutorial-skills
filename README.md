@@ -4,6 +4,8 @@ A portable Agent Skill for creating clear, structured, beginner-friendly educati
 
 It is designed for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, and other agents that support the [Agent Skills format](https://agentskills.io/).
 
+Repository: [BenjaminAkyen/expository-tutorial-skills](https://github.com/BenjaminAkyen/expository-tutorial-skills)
+
 ## Included skill
 
 ### `expository-tutorial-writer`
@@ -18,19 +20,17 @@ The optional `agents/openai.yaml` file provides enhanced display metadata for Co
 
 ## Install
 
-Replace `YOUR-GITHUB-USERNAME` with the repository owner's GitHub username.
-
 Let the Skills CLI detect the compatible agents installed on your computer:
 
 ```sh
-npx skills add YOUR-GITHUB-USERNAME/expository-tutorial-skills \
+npx skills add BenjaminAkyen/expository-tutorial-skills \
   --skill expository-tutorial-writer
 ```
 
 Install globally for Claude Code:
 
 ```sh
-npx skills add YOUR-GITHUB-USERNAME/expository-tutorial-skills \
+npx skills add BenjaminAkyen/expository-tutorial-skills \
   --skill expository-tutorial-writer \
   --agent claude-code \
   --global
@@ -39,7 +39,7 @@ npx skills add YOUR-GITHUB-USERNAME/expository-tutorial-skills \
 Install globally for Codex:
 
 ```sh
-npx skills add YOUR-GITHUB-USERNAME/expository-tutorial-skills \
+npx skills add BenjaminAkyen/expository-tutorial-skills \
   --skill expository-tutorial-writer \
   --agent codex \
   --global
@@ -48,7 +48,7 @@ npx skills add YOUR-GITHUB-USERNAME/expository-tutorial-skills \
 Install globally for both Claude Code and Codex:
 
 ```sh
-npx skills add YOUR-GITHUB-USERNAME/expository-tutorial-skills \
+npx skills add BenjaminAkyen/expository-tutorial-skills \
   --skill expository-tutorial-writer \
   --agent claude-code \
   --agent codex \
@@ -59,18 +59,18 @@ The Skills CLI supports additional agents. Substitute another supported agent id
 
 ## Try it locally
 
-From the repository's parent directory:
+From inside the repository directory:
 
 ```sh
-npx skills add ./expository-tutorial-skills --list
-npx skills add ./expository-tutorial-skills \
+npx skills add . --list
+npx skills add . \
   --skill expository-tutorial-writer
 ```
 
 To target Claude Code and Codex during local testing:
 
 ```sh
-npx skills add ./expository-tutorial-skills \
+npx skills add . \
   --skill expository-tutorial-writer \
   --agent claude-code \
   --agent codex
